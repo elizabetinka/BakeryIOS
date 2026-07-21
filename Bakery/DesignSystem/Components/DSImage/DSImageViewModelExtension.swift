@@ -20,10 +20,15 @@ extension DSImageViewModel: Decodable {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         
         identifier = try container.decode(String.self, forKey: .identifier)
-        let imageBase64 = try container.decode(String.self, forKey: .imageBase64)
-        if let data = Data(base64Encoded: imageBase64) {
-            let ui_image = UIImage(data: data)
-            image = ui_image
+        if (identifier == "logo"){
+            image = .logo
+        }
+        else {
+            let imageBase64 = try container.decode(String.self, forKey: .imageBase64)
+            if let data = Data(base64Encoded: imageBase64) {
+                let ui_image = UIImage(data: data)
+                image = ui_image
+            }
         }
 
         size = try container.decode(DSImageSize.self, forKey: .size)

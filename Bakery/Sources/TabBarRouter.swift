@@ -75,10 +75,10 @@ class TabBarRouter: TabBarRouterProtocol {
         case let .universal(config):
             openUniversal(config: config)
         case .someUniversalImplement:
-            let config = UniversalScreenConfig(endpoint: "https://alfa-itmo.ru/server/v1/storage/", key: "some-screen")
+            let config = UniversalScreenConfig(endpoint: AppConfig.baseUrl, key: someScreenKey)
             openUniversal(config: config)
         case .promocode:
-            let config = UniversalScreenConfig(endpoint: "https://alfa-itmo.ru/server/v1/storage/", key: "promocode-screen")
+            let config = UniversalScreenConfig(endpoint: AppConfig.baseUrl, key: promScreenKey)
             openUniversal(config: config)
         }
     }
@@ -86,8 +86,21 @@ class TabBarRouter: TabBarRouterProtocol {
     
     let tabBarController: UITabBarController
     var currentAnimatedController: UIViewController?
+    
+    private var someScreenKey = ""
+    private var promScreenKey = ""
 
     init() {
+        let (k,_) = SecretService.getKey(for: "some-screen")
+        if let key = k {
+            self.someScreenKey = key
+        }
+        
+        let (k2,_) = SecretService.getKey(for: "promocode-screen")
+        if let key = k2 {
+            self.promScreenKey = key
+        }
+
         self.tabBarController = UITabBarController()
         registerHandlers()
     }

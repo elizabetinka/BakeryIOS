@@ -23,6 +23,12 @@ class MenuService: MenuServiceProtocol {
             self.username = name
             self.password = pass
         }
+        
+        let (k,_) = SecretService.getKey(for: "item")
+        if let key = k {
+            self.itemKey = key
+        }
+
         let config = URLSessionConfiguration.default
         config.timeoutIntervalForRequest = AppConfig.timeoutIntervalForRequest
         config.timeoutIntervalForResource = AppConfig.timeoutIntervalForResource
@@ -31,7 +37,8 @@ class MenuService: MenuServiceProtocol {
     
     let session : URLSession
     let imageLoader: ImageLoaderProtocol = ImageLoader.shared
-    private let baseURL = AppConfig.itemBaseUrl
+    private let baseURL = AppConfig.baseUrl
+    private var itemKey  = ""
     private var username = ""
     private var password = ""
     
@@ -73,13 +80,14 @@ class MenuService: MenuServiceProtocol {
         }
         let base64LoginString = loginData.base64EncodedString()
     
-        guard let url = URL(string: baseURL) else {
+        guard let url = URL(string: "\(baseURL)\(itemKey)") else {
             return (nil, .getItemFailed(underlyingError: URLError(.badURL)))
         }
     
         var request = URLRequest(url: url)
         request.httpMethod = "GET"
-        request.setValue("Basic \(base64LoginString)", forHTTPHeaderField: "Authorization")
+        request.setValue(username, forHTTPHeaderField: "X-Master-Key")
+        request.setValue("false", forHTTPHeaderField: "X-Bin-Meta")
             
         do {
             let (data, _) = try await session.data(for: request)

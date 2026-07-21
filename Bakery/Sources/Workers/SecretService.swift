@@ -15,6 +15,9 @@ class SecretService {
     private static let filename = AppConfig.secretFilename
     private static let fileType = AppConfig.secretType
     
+    private static let keyFilename = AppConfig.keysFilename
+    private static let keyFileType = AppConfig.keysType
+    
     static func getCredentials() -> (String?, String?,Error?) {
         if let path = Bundle.main.path(forResource: filename, ofType: fileType) {
             
@@ -32,5 +35,21 @@ class SecretService {
             }
         }
         return (nil,nil,SecretServiceError.authFailed(message: "нет файла с секретами"))
+    }
+    
+    static func getKey(for service: String ) -> (String?,Error?) {
+        guard
+            let url = Bundle.main.url(forResource: keyFilename, withExtension: keyFileType),
+            let data = try? Data(contentsOf: url),
+            let ids = try? JSONDecoder().decode([String: String].self, from: data)
+        else {
+            return (nil, SecretServiceError.authFailed(message: "Не удалось прочитать файл с ключами"))
+        }
+
+        guard let key = ids[service] else {
+            return (nil, SecretServiceError.authFailed(message: "Ключ '\(service)' не найден"))
+        }
+
+        return (key, nil)
     }
 }

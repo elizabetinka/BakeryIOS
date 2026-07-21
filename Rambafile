@@ -1,0 +1,23 @@
+### Headers settings
+company: Bakery
+
+### Xcode project settings
+project_name: Bakery
+xcodeproj_path: Bakery.xcodeproj
+
+### Code generation settings section
+# The main project target name
+project_target: Bakery
+
+# The file path for new modules
+project_file_path: Bakery/Sources/Modules
+
+# The Xcode group path to new modules
+project_group_path: Bakery/Sources/Modules
+
+### Templates
+catalogs:
+- 'https://github.com/alfa-laboratory/YARCH-Template'
+
+templates:
+- {name: yarch}

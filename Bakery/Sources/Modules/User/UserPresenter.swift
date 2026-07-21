@@ -65,7 +65,7 @@ class UserPresenter: UserPresentationLogic {
     private func  getInitialViewModel(name: String = "неизвестное имя", phoneNumber: String = "неизвестный номер телефона", bonus: String = "unknown", status: String = "unknown") -> UserViewModel {
         var model = UserViewModel()
         
-        let nameLayout = DSLayout(margin: DSLayoutMarging(width: .fill, topMargin: .m, HMargin: .m), padding: DSLayoutPadding())
+        let nameLayout = DSLayout(margin: DSLayoutMarging(width: .fill, topMargin: .m, HMargin: .m), padding: DSLayoutPadding(VPadding: .xs))
         
         model.nameLabel = DSLabelViewModel(text: name, style: .primary, state: .default, size: .l, layout: nameLayout)
         

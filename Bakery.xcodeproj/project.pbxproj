@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -16,7 +16,6 @@
 		0B05A6ED2DB1602700C12749 /* AppereanceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B05A6EC2DB1602700C12749 /* AppereanceViews.swift */; };
 		0B29BCC32DB3D519007DDF67 /* JsonModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B29BCC22DB3D519007DDF67 /* JsonModel.swift */; };
 		0B29BCC52DB46F84007DDF67 /* ImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B29BCC42DB46F84007DDF67 /* ImageLoader.swift */; };
-		0B29BCC72DB48B61007DDF67 /* userSecrets.txt in Resources */ = {isa = PBXBuildFile; fileRef = 0B29BCC62DB48B53007DDF67 /* userSecrets.txt */; };
 		0B29BCC92DB48BC8007DDF67 /* SecretService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B29BCC82DB48BC8007DDF67 /* SecretService.swift */; };
 		0B29BCCF2DB5288A007DDF67 /* TableManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B29BCCE2DB5288A007DDF67 /* TableManager.swift */; };
 		0B29BCD12DB54DE2007DDF67 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B29BCD02DB54DE2007DDF67 /* CardView.swift */; };
@@ -73,6 +72,14 @@
 		0B42DB162DAEEDC700540BCE /* UserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B42DB152DAEEDC700540BCE /* UserService.swift */; };
 		0B42DB182DAEF11800540BCE /* UserSessionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B42DB172DAEF11800540BCE /* UserSessionService.swift */; };
 		0B6824232DB5A6AC009E348A /* MenuDetailsViewExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B6824222DB5A6AC009E348A /* MenuDetailsViewExtension.swift */; };
+		0B7722C22DDA128100F94144 /* LayoutUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B7722C12DDA127400F94144 /* LayoutUtils.swift */; };
+		0B7722C62DDA15AC00F94144 /* JsonMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B7722C52DDA15AB00F94144 /* JsonMapper.swift */; };
+		0B7722C82DDA160600F94144 /* DSButtonViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B7722C72DDA15FA00F94144 /* DSButtonViewModelExtension.swift */; };
+		0B7722CA2DDA34D400F94144 /* DSLayoutExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B7722C92DDA34CC00F94144 /* DSLayoutExtension.swift */; };
+		0B80810A300E7E5F008FBCE1 /* userSecrets.txt in Resources */ = {isa = PBXBuildFile; fileRef = 0B808109300E7E5F008FBCE1 /* userSecrets.txt */; };
+		0B808110300F0C91008FBCE1 /* keySecrets.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B80810F300F0C91008FBCE1 /* keySecrets.json */; };
+		0B80ED592DDAB48B004384DF /* DSLabelViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B80ED582DDAB48B004384DF /* DSLabelViewModelExtension.swift */; };
+		0B80ED5E2DDAB9B5004384DF /* DSTextFieldViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B80ED5D2DDAB9B5004384DF /* DSTextFieldViewModelExtension.swift */; };
 		0B8561572DC145E900EECD08 /* DSButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561562DC145E500EECD08 /* DSButton.swift */; };
 		0B8561592DC145F700EECD08 /* DSButtonViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561582DC145F000EECD08 /* DSButtonViewModel.swift */; };
 		0B85615B2DC1460600EECD08 /* DSButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B85615A2DC145FE00EECD08 /* DSButtonStyle.swift */; };
@@ -113,13 +120,11 @@
 		0B8561CC2DCD302700EECD08 /* DSStackStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561CB2DCD302000EECD08 /* DSStackStyle.swift */; };
 		0B8561CE2DCD3CDE00EECD08 /* DSStackSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561CD2DCD3CD700EECD08 /* DSStackSize.swift */; };
 		0B8561D02DCD3E1B00EECD08 /* DSViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561CF2DCD3E1200EECD08 /* DSViewModel.swift */; };
-		0B8561D22DCD429F00EECD08 /* ComponentFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561D12DCD429700EECD08 /* ComponentFactory.swift */; };
 		0B8561D72DCD54A200EECD08 /* ErrorViewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561D32DCD54A200EECD08 /* ErrorViewState.swift */; };
 		0B8561D82DCD54A200EECD08 /* ErrorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561D42DCD54A200EECD08 /* ErrorViewModel.swift */; };
 		0B8561D92DCD54A200EECD08 /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561D52DCD54A200EECD08 /* ErrorView.swift */; };
 		0B8561E02DCD848700EECD08 /* DSContainerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561DC2DCD848700EECD08 /* DSContainerViewModel.swift */; };
 		0B8561E52DCD853300EECD08 /* DSContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561E42DCD853300EECD08 /* DSContainer.swift */; };
-		0B8561E72DCD869500EECD08 /* ApplyLayoutHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561E62DCD869500EECD08 /* ApplyLayoutHelper.swift */; };
 		0B8561EA2DCD8DAC00EECD08 /* DSSpacer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561E92DCD8DA400EECD08 /* DSSpacer.swift */; };
 		0B8561EC2DCD8DDA00EECD08 /* DSSpacerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561EB2DCD8DD200EECD08 /* DSSpacerViewModel.swift */; };
 		0B8561EE2DCD9F1D00EECD08 /* UiViewFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8561ED2DCD9F1500EECD08 /* UiViewFinder.swift */; };
@@ -138,6 +143,29 @@
 		0B8562312DD039A700EECD08 /* ActionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8562302DD039A300EECD08 /* ActionService.swift */; };
 		0B8562332DD039D300EECD08 /* ActionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8562322DD039D300EECD08 /* ActionModel.swift */; };
 		0B8562352DD0422F00EECD08 /* ActionDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8562342DD0422F00EECD08 /* ActionDataStore.swift */; };
+		0BA42DB42DDB3547007E3D16 /* DSActivityIndicatorViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DB32DDB3547007E3D16 /* DSActivityIndicatorViewModelExtension.swift */; };
+		0BA42DB82DDB387D007E3D16 /* DSImageViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DB72DDB387D007E3D16 /* DSImageViewModelExtension.swift */; };
+		0BA42DBC2DDB4EFD007E3D16 /* ErrorViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DBB2DDB4EFD007E3D16 /* ErrorViewModelExtension.swift */; };
+		0BA42DC12DDB54F2007E3D16 /* DSSpacerViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DC02DDB54F2007E3D16 /* DSSpacerViewModelExtension.swift */; };
+		0BA42DC52DDB58F3007E3D16 /* DSStackViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DC42DDB58F3007E3D16 /* DSStackViewModelExtension.swift */; };
+		0BA42DCA2DDB72B4007E3D16 /* DSContainerViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DC92DDB72B4007E3D16 /* DSContainerViewModelExtension.swift */; };
+		0BA42DCE2DDB766E007E3D16 /* UserInfoCardViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DCD2DDB766E007E3D16 /* UserInfoCardViewModelExtension.swift */; };
+		0BA42DD52DDB8CFB007E3D16 /* ActionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DD42DDB8CF4007E3D16 /* ActionHandler.swift */; };
+		0BA42DD72DDBB451007E3D16 /* CommonCardViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DD62DDBB451007E3D16 /* CommonCardViewModelExtension.swift */; };
+		0BA42DDC2DDBBC72007E3D16 /* ComponentFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA42DDB2DDBBC72007E3D16 /* ComponentFactory.swift */; };
+		0BD7F6992DDCCC44001B43DD /* UniversalViewInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6902DDCCC44001B43DD /* UniversalViewInfo.swift */; };
+		0BD7F69A2DDCCC44001B43DD /* UniversalDataFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6942DDCCC44001B43DD /* UniversalDataFlow.swift */; };
+		0BD7F69B2DDCCC44001B43DD /* UniversalViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6972DDCCC44001B43DD /* UniversalViewController.swift */; };
+		0BD7F69C2DDCCC44001B43DD /* UniversalInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6952DDCCC44001B43DD /* UniversalInteractor.swift */; };
+		0BD7F69D2DDCCC44001B43DD /* UniversalPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6962DDCCC44001B43DD /* UniversalPresenter.swift */; };
+		0BD7F69E2DDCCC44001B43DD /* UniversalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F68F2DDCCC44001B43DD /* UniversalView.swift */; };
+		0BD7F69F2DDCCC44001B43DD /* UniversalViewStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F68E2DDCCC44001B43DD /* UniversalViewStyle.swift */; };
+		0BD7F6A02DDCCC44001B43DD /* UniversalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6912DDCCC44001B43DD /* UniversalViewModel.swift */; };
+		0BD7F6A22DDCCC44001B43DD /* UniversalBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6932DDCCC44001B43DD /* UniversalBuilder.swift */; };
+		0BD7F6A62DDD333C001B43DD /* UniversalViewModelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6A52DDD332C001B43DD /* UniversalViewModelExtension.swift */; };
+		0BD7F6AB2DDD4D49001B43DD /* UniversalProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6AA2DDD4D49001B43DD /* UniversalProvider.swift */; };
+		0BD7F6AD2DDD4E80001B43DD /* BDUIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6AC2DDD4E80001B43DD /* BDUIService.swift */; };
+		0BD7F6AF2DDD518A001B43DD /* BDUICasheStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD7F6AE2DDD518A001B43DD /* BDUICasheStore.swift */; };
 		0BF1653F2DAFC3F900642319 /* logo.png in Resources */ = {isa = PBXBuildFile; fileRef = 0BF1653E2DAFC3F900642319 /* logo.png */; };
 		3EFBEF2433547655B1F3DAD9 /* MenuDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01CB320D9C4E37709247D435 /* MenuDetailsViewModel.swift */; };
 		40EBE383BD46C6A9D3D4C0F6 /* MenuDetailsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF59962A3C15B49F9CF42C55 /* MenuDetailsPresenter.swift */; };
@@ -153,6 +181,16 @@
 		E9EA4104D138B5F832281A6C /* MenuDetailsInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC909B6E16041D853026EDCD /* MenuDetailsInteractor.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		0BA42DA22DDB2A96007E3D16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 41323E022DA5DEF100E0F3F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 41323E092DA5DEF100E0F3F4;
+			remoteInfo = Bakery;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		01CB320D9C4E37709247D435 /* MenuDetailsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MenuDetailsViewModel.swift; sourceTree = "<group>"; };
 		0B05A6D82DB1197700C12749 /* StringExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringExtension.swift; sourceTree = "<group>"; };
@@ -163,7 +201,6 @@
 		0B05A6EC2DB1602700C12749 /* AppereanceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppereanceViews.swift; sourceTree = "<group>"; };
 		0B29BCC22DB3D519007DDF67 /* JsonModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JsonModel.swift; sourceTree = "<group>"; };
 		0B29BCC42DB46F84007DDF67 /* ImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLoader.swift; sourceTree = "<group>"; };
-		0B29BCC62DB48B53007DDF67 /* userSecrets.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = userSecrets.txt; sourceTree = "<group>"; };
 		0B29BCC82DB48BC8007DDF67 /* SecretService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretService.swift; sourceTree = "<group>"; };
 		0B29BCCE2DB5288A007DDF67 /* TableManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableManager.swift; sourceTree = "<group>"; };
 		0B29BCD02DB54DE2007DDF67 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
@@ -220,6 +257,14 @@
 		0B42DB152DAEEDC700540BCE /* UserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserService.swift; sourceTree = "<group>"; };
 		0B42DB172DAEF11800540BCE /* UserSessionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSessionService.swift; sourceTree = "<group>"; };
 		0B6824222DB5A6AC009E348A /* MenuDetailsViewExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuDetailsViewExtension.swift; sourceTree = "<group>"; };
+		0B7722C12DDA127400F94144 /* LayoutUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutUtils.swift; sourceTree = "<group>"; };
+		0B7722C52DDA15AB00F94144 /* JsonMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JsonMapper.swift; sourceTree = "<group>"; };
+		0B7722C72DDA15FA00F94144 /* DSButtonViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSButtonViewModelExtension.swift; sourceTree = "<group>"; };
+		0B7722C92DDA34CC00F94144 /* DSLayoutExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSLayoutExtension.swift; sourceTree = "<group>"; };
+		0B808109300E7E5F008FBCE1 /* userSecrets.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = userSecrets.txt; sourceTree = "<group>"; };
+		0B80810F300F0C91008FBCE1 /* keySecrets.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = keySecrets.json; sourceTree = "<group>"; };
+		0B80ED582DDAB48B004384DF /* DSLabelViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSLabelViewModelExtension.swift; sourceTree = "<group>"; };
+		0B80ED5D2DDAB9B5004384DF /* DSTextFieldViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTextFieldViewModelExtension.swift; sourceTree = "<group>"; };
 		0B8561562DC145E500EECD08 /* DSButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSButton.swift; sourceTree = "<group>"; };
 		0B8561582DC145F000EECD08 /* DSButtonViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSButtonViewModel.swift; sourceTree = "<group>"; };
 		0B85615A2DC145FE00EECD08 /* DSButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSButtonStyle.swift; sourceTree = "<group>"; };
@@ -260,13 +305,11 @@
 		0B8561CB2DCD302000EECD08 /* DSStackStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSStackStyle.swift; sourceTree = "<group>"; };
 		0B8561CD2DCD3CD700EECD08 /* DSStackSize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSStackSize.swift; sourceTree = "<group>"; };
 		0B8561CF2DCD3E1200EECD08 /* DSViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSViewModel.swift; sourceTree = "<group>"; };
-		0B8561D12DCD429700EECD08 /* ComponentFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentFactory.swift; sourceTree = "<group>"; };
 		0B8561D32DCD54A200EECD08 /* ErrorViewState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorViewState.swift; sourceTree = "<group>"; };
 		0B8561D42DCD54A200EECD08 /* ErrorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorViewModel.swift; sourceTree = "<group>"; };
 		0B8561D52DCD54A200EECD08 /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
 		0B8561DC2DCD848700EECD08 /* DSContainerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSContainerViewModel.swift; sourceTree = "<group>"; };
 		0B8561E42DCD853300EECD08 /* DSContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSContainer.swift; sourceTree = "<group>"; };
-		0B8561E62DCD869500EECD08 /* ApplyLayoutHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplyLayoutHelper.swift; sourceTree = "<group>"; };
 		0B8561E92DCD8DA400EECD08 /* DSSpacer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSSpacer.swift; sourceTree = "<group>"; };
 		0B8561EB2DCD8DD200EECD08 /* DSSpacerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSSpacerViewModel.swift; sourceTree = "<group>"; };
 		0B8561ED2DCD9F1500EECD08 /* UiViewFinder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UiViewFinder.swift; sourceTree = "<group>"; };
@@ -286,6 +329,30 @@
 		0B8562322DD039D300EECD08 /* ActionModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionModel.swift; sourceTree = "<group>"; };
 		0B8562342DD0422F00EECD08 /* ActionDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionDataStore.swift; sourceTree = "<group>"; };
 		0B8562362DD0CDD700EECD08 /* .swiftlint.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = .swiftlint.yml; sourceTree = "<group>"; };
+		0BA42D9E2DDB2A96007E3D16 /* BakeryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BakeryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0BA42DB32DDB3547007E3D16 /* DSActivityIndicatorViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSActivityIndicatorViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DB72DDB387D007E3D16 /* DSImageViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSImageViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DBB2DDB4EFD007E3D16 /* ErrorViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DC02DDB54F2007E3D16 /* DSSpacerViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSSpacerViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DC42DDB58F3007E3D16 /* DSStackViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSStackViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DC92DDB72B4007E3D16 /* DSContainerViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSContainerViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DCD2DDB766E007E3D16 /* UserInfoCardViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserInfoCardViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DD42DDB8CF4007E3D16 /* ActionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionHandler.swift; sourceTree = "<group>"; };
+		0BA42DD62DDBB451007E3D16 /* CommonCardViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonCardViewModelExtension.swift; sourceTree = "<group>"; };
+		0BA42DDB2DDBBC72007E3D16 /* ComponentFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentFactory.swift; sourceTree = "<group>"; };
+		0BD7F68E2DDCCC44001B43DD /* UniversalViewStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalViewStyle.swift; sourceTree = "<group>"; };
+		0BD7F68F2DDCCC44001B43DD /* UniversalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalView.swift; sourceTree = "<group>"; };
+		0BD7F6902DDCCC44001B43DD /* UniversalViewInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalViewInfo.swift; sourceTree = "<group>"; };
+		0BD7F6912DDCCC44001B43DD /* UniversalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalViewModel.swift; sourceTree = "<group>"; };
+		0BD7F6932DDCCC44001B43DD /* UniversalBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalBuilder.swift; sourceTree = "<group>"; };
+		0BD7F6942DDCCC44001B43DD /* UniversalDataFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalDataFlow.swift; sourceTree = "<group>"; };
+		0BD7F6952DDCCC44001B43DD /* UniversalInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalInteractor.swift; sourceTree = "<group>"; };
+		0BD7F6962DDCCC44001B43DD /* UniversalPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalPresenter.swift; sourceTree = "<group>"; };
+		0BD7F6972DDCCC44001B43DD /* UniversalViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalViewController.swift; sourceTree = "<group>"; };
+		0BD7F6A52DDD332C001B43DD /* UniversalViewModelExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalViewModelExtension.swift; sourceTree = "<group>"; };
+		0BD7F6AA2DDD4D49001B43DD /* UniversalProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalProvider.swift; sourceTree = "<group>"; };
+		0BD7F6AC2DDD4E80001B43DD /* BDUIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BDUIService.swift; sourceTree = "<group>"; };
+		0BD7F6AE2DDD518A001B43DD /* BDUICasheStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BDUICasheStore.swift; sourceTree = "<group>"; };
 		0BF1653E2DAFC3F900642319 /* logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = logo.png; sourceTree = "<group>"; };
 		0D60726B56A03BFADC52F0C0 /* MenuDetailsViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MenuDetailsViewController.swift; sourceTree = "<group>"; };
 		41323E0A2DA5DEF100E0F3F4 /* Bakery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bakery.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -304,7 +371,18 @@
 		FF59962A3C15B49F9CF42C55 /* MenuDetailsPresenter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MenuDetailsPresenter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0BA42D9F2DDB2A96007E3D16 /* BakeryTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = BakeryTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
+		0BA42D9B2DDB2A96007E3D16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		41323E072DA5DEF100E0F3F4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -517,6 +595,7 @@
 		0B42DABA2DAE804D00540BCE /* Modules */ = {
 			isa = PBXGroup;
 			children = (
+				0BD7F6982DDCCC44001B43DD /* Universal */,
 				0B42DA7C2DAE804D00540BCE /* Common */,
 				0B42DA8E2DAE804D00540BCE /* Menu */,
 				0B42DA9D2DAE804D00540BCE /* User */,
@@ -530,6 +609,8 @@
 		0B42DABF2DAE804D00540BCE /* Workers */ = {
 			isa = PBXGroup;
 			children = (
+				0BD7F6AE2DDD518A001B43DD /* BDUICasheStore.swift */,
+				0BD7F6AC2DDD4E80001B43DD /* BDUIService.swift */,
 				0B8562342DD0422F00EECD08 /* ActionDataStore.swift */,
 				0B8562322DD039D300EECD08 /* ActionModel.swift */,
 				0B8562302DD039A300EECD08 /* ActionService.swift */,
@@ -575,15 +656,26 @@
 			path = Extensions;
 			sourceTree = "<group>";
 		};
+		0B7722C02DDA0F0700F94144 /* DesignSystemIml */ = {
+			isa = PBXGroup;
+			children = (
+				0BA42DDB2DDBBC72007E3D16 /* ComponentFactory.swift */,
+				0BA42DD42DDB8CF4007E3D16 /* ActionHandler.swift */,
+				0B7722C52DDA15AB00F94144 /* JsonMapper.swift */,
+				0B7722C12DDA127400F94144 /* LayoutUtils.swift */,
+			);
+			path = DesignSystemIml;
+			sourceTree = "<group>";
+		};
 		0B8561532DC1456000EECD08 /* DesignSystem */ = {
 			isa = PBXGroup;
 			children = (
+				0B7722C92DDA34CC00F94144 /* DSLayoutExtension.swift */,
 				0B8561EF2DCE214200EECD08 /* DSView.swift */,
-				0B8561E62DCD869500EECD08 /* ApplyLayoutHelper.swift */,
-				0B8561D12DCD429700EECD08 /* ComponentFactory.swift */,
 				0B8561CF2DCD3E1200EECD08 /* DSViewModel.swift */,
 				0B85615C2DC147A400EECD08 /* Tokens */,
 				0B8561542DC1457B00EECD08 /* Components */,
+				0B8561A32DCBA6F500EECD08 /* DSLayout.swift */,
 			);
 			path = DesignSystem;
 			sourceTree = "<group>";
@@ -597,7 +689,6 @@
 				0B8561DA2DCD847600EECD08 /* DSContainer */,
 				0B8561D62DCD54A200EECD08 /* ErrorView */,
 				0B8561C62DCD2FA800EECD08 /* DSStack */,
-				0B8561A32DCBA6F500EECD08 /* DSLayout.swift */,
 				0B8561952DCAAF4300EECD08 /* DSImage */,
 				0B8561882DC98A0C00EECD08 /* DSActivityIndicator */,
 				0B85617B2DC595C900EECD08 /* DSLabel */,
@@ -610,6 +701,7 @@
 		0B8561552DC145C000EECD08 /* DSButton */ = {
 			isa = PBXGroup;
 			children = (
+				0B7722C72DDA15FA00F94144 /* DSButtonViewModelExtension.swift */,
 				0B8561612DC14E4D00EECD08 /* DSButtonState.swift */,
 				0B85615F2DC14E0000EECD08 /* DSButtonSize.swift */,
 				0B85615A2DC145FE00EECD08 /* DSButtonStyle.swift */,
@@ -630,6 +722,7 @@
 		0B8561692DC22FFC00EECD08 /* DSTextField */ = {
 			isa = PBXGroup;
 			children = (
+				0B80ED5D2DDAB9B5004384DF /* DSTextFieldViewModelExtension.swift */,
 				0B8561742DC50EE000EECD08 /* DSTextFieldInfo.swift */,
 				0B8561722DC3ED3600EECD08 /* DSTextFieldSize.swift */,
 				0B8561702DC3C2EC00EECD08 /* DSTextField.swift */,
@@ -643,6 +736,7 @@
 		0B85617B2DC595C900EECD08 /* DSLabel */ = {
 			isa = PBXGroup;
 			children = (
+				0B80ED582DDAB48B004384DF /* DSLabelViewModelExtension.swift */,
 				0B8561842DC5AA7D00EECD08 /* DSLabelSize.swift */,
 				0B8561822DC5A93800EECD08 /* DSLabelState.swift */,
 				0B8561802DC5A79600EECD08 /* DSLabelStyle.swift */,
@@ -655,6 +749,7 @@
 		0B8561882DC98A0C00EECD08 /* DSActivityIndicator */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DB32DDB3547007E3D16 /* DSActivityIndicatorViewModelExtension.swift */,
 				0B8561912DC98BE100EECD08 /* DSActivityIndicatorSize.swift */,
 				0B85618F2DC98B5C00EECD08 /* DSActivityIndicatorStyle.swift */,
 				0B85618D2DC98A6E00EECD08 /* DSActivityIndicatorState.swift */,
@@ -667,6 +762,7 @@
 		0B8561952DCAAF4300EECD08 /* DSImage */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DB72DDB387D007E3D16 /* DSImageViewModelExtension.swift */,
 				0B85619B2DCAAF7A00EECD08 /* DSImageViewModel.swift */,
 				0B8561982DCAAF5500EECD08 /* DSImage.swift */,
 				0B8561962DCAAF4D00EECD08 /* DSImageSize.swift */,
@@ -677,6 +773,7 @@
 		0B8561C62DCD2FA800EECD08 /* DSStack */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DC42DDB58F3007E3D16 /* DSStackViewModelExtension.swift */,
 				0B8562042DCE84BB00EECD08 /* DSStackAligment.swift */,
 				0B8561CD2DCD3CD700EECD08 /* DSStackSize.swift */,
 				0B8561C92DCD300D00EECD08 /* DSStackViewModel.swift */,
@@ -689,6 +786,7 @@
 		0B8561D62DCD54A200EECD08 /* ErrorView */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DBB2DDB4EFD007E3D16 /* ErrorViewModelExtension.swift */,
 				0B8561FE2DCE44FF00EECD08 /* ErrorViewStyle.swift */,
 				0B8561D32DCD54A200EECD08 /* ErrorViewState.swift */,
 				0B8561D42DCD54A200EECD08 /* ErrorViewModel.swift */,
@@ -700,6 +798,7 @@
 		0B8561DA2DCD847600EECD08 /* DSContainer */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DC92DDB72B4007E3D16 /* DSContainerViewModelExtension.swift */,
 				0B8561E42DCD853300EECD08 /* DSContainer.swift */,
 				0B8561DC2DCD848700EECD08 /* DSContainerViewModel.swift */,
 			);
@@ -709,6 +808,7 @@
 		0B8561E82DCD8D8C00EECD08 /* DSSpacer */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DC02DDB54F2007E3D16 /* DSSpacerViewModelExtension.swift */,
 				0B8561EB2DCD8DD200EECD08 /* DSSpacerViewModel.swift */,
 				0B8561E92DCD8DA400EECD08 /* DSSpacer.swift */,
 			);
@@ -718,6 +818,7 @@
 		0B8561FA2DCE413200EECD08 /* UserInfoCard */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DCD2DDB766E007E3D16 /* UserInfoCardViewModelExtension.swift */,
 				0B8561F72DCE413200EECD08 /* UserInfoCardViewStyle.swift */,
 				0B8561F82DCE413200EECD08 /* UserInfoCardViewModel.swift */,
 				0B8561F92DCE413200EECD08 /* UserInfoCard.swift */,
@@ -728,12 +829,47 @@
 		0B8562212DCFC75700EECD08 /* CommonCard */ = {
 			isa = PBXGroup;
 			children = (
+				0BA42DD62DDBB451007E3D16 /* CommonCardViewModelExtension.swift */,
 				0B8562282DCFCC3E00EECD08 /* CommonCardSize.swift */,
 				0B8562262DCFC93D00EECD08 /* CommonCardStyle.swift */,
 				0B8562222DCFC76700EECD08 /* CommonCardViewModel.swift */,
 				0B8562232DCFC76700EECD08 /* CommonCard.swift */,
 			);
 			path = CommonCard;
+			sourceTree = "<group>";
+		};
+		0BD7F68D2DDCCC44001B43DD /* Provider */ = {
+			isa = PBXGroup;
+			children = (
+				0BD7F6AA2DDD4D49001B43DD /* UniversalProvider.swift */,
+			);
+			path = Provider;
+			sourceTree = "<group>";
+		};
+		0BD7F6922DDCCC44001B43DD /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0BD7F6A52DDD332C001B43DD /* UniversalViewModelExtension.swift */,
+				0BD7F68E2DDCCC44001B43DD /* UniversalViewStyle.swift */,
+				0BD7F68F2DDCCC44001B43DD /* UniversalView.swift */,
+				0BD7F6902DDCCC44001B43DD /* UniversalViewInfo.swift */,
+				0BD7F6912DDCCC44001B43DD /* UniversalViewModel.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		0BD7F6982DDCCC44001B43DD /* Universal */ = {
+			isa = PBXGroup;
+			children = (
+				0BD7F68D2DDCCC44001B43DD /* Provider */,
+				0BD7F6922DDCCC44001B43DD /* View */,
+				0BD7F6932DDCCC44001B43DD /* UniversalBuilder.swift */,
+				0BD7F6942DDCCC44001B43DD /* UniversalDataFlow.swift */,
+				0BD7F6952DDCCC44001B43DD /* UniversalInteractor.swift */,
+				0BD7F6962DDCCC44001B43DD /* UniversalPresenter.swift */,
+				0BD7F6972DDCCC44001B43DD /* UniversalViewController.swift */,
+			);
+			path = Universal;
 			sourceTree = "<group>";
 		};
 		1C137E5A58CED601FFA848D9 /* View */ = {
@@ -759,6 +895,7 @@
 				0B8562362DD0CDD700EECD08 /* .swiftlint.yml */,
 				419F2EA32DA66E8B007579D3 /* README.md */,
 				41323E0C2DA5DEF100E0F3F4 /* Bakery */,
+				0BA42D9F2DDB2A96007E3D16 /* BakeryTests */,
 				41323E0B2DA5DEF100E0F3F4 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -767,6 +904,7 @@
 			isa = PBXGroup;
 			children = (
 				41323E0A2DA5DEF100E0F3F4 /* Bakery.app */,
+				0BA42D9E2DDB2A96007E3D16 /* BakeryTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -774,8 +912,10 @@
 		41323E0C2DA5DEF100E0F3F4 /* Bakery */ = {
 			isa = PBXGroup;
 			children = (
+				0B80810F300F0C91008FBCE1 /* keySecrets.json */,
+				0B808109300E7E5F008FBCE1 /* userSecrets.txt */,
+				0B7722C02DDA0F0700F94144 /* DesignSystemIml */,
 				0B8561532DC1456000EECD08 /* DesignSystem */,
-				0B29BCC62DB48B53007DDF67 /* userSecrets.txt */,
 				0B05A6DA2DB11CBD00C12749 /* AppConfig.swift */,
 				0B42DB092DAE805400540BCE /* Extensions */,
 				0B42DAC42DAE804D00540BCE /* Sources */,
@@ -832,6 +972,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		0BA42D9D2DDB2A96007E3D16 /* BakeryTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0BA42DA62DDB2A96007E3D16 /* Build configuration list for PBXNativeTarget "BakeryTests" */;
+			buildPhases = (
+				0BA42D9A2DDB2A96007E3D16 /* Sources */,
+				0BA42D9B2DDB2A96007E3D16 /* Frameworks */,
+				0BA42D9C2DDB2A96007E3D16 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0BA42DA32DDB2A96007E3D16 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0BA42D9F2DDB2A96007E3D16 /* BakeryTests */,
+			);
+			name = BakeryTests;
+			packageProductDependencies = (
+			);
+			productName = BakeryTests;
+			productReference = 0BA42D9E2DDB2A96007E3D16 /* BakeryTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		41323E092DA5DEF100E0F3F4 /* Bakery */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 41323E1E2DA5DEF500E0F3F4 /* Build configuration list for PBXNativeTarget "Bakery" */;
@@ -856,9 +1019,13 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1520;
+				LastSwiftUpdateCheck = 1630;
 				LastUpgradeCheck = 1520;
 				TargetAttributes = {
+					0BA42D9D2DDB2A96007E3D16 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 41323E092DA5DEF100E0F3F4;
+					};
 					41323E092DA5DEF100E0F3F4 = {
 						CreatedOnToolsVersion = 15.2;
 					};
@@ -878,18 +1045,27 @@
 			projectRoot = "";
 			targets = (
 				41323E092DA5DEF100E0F3F4 /* Bakery */,
+				0BA42D9D2DDB2A96007E3D16 /* BakeryTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		0BA42D9C2DDB2A96007E3D16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		41323E082DA5DEF100E0F3F4 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				0BF1653F2DAFC3F900642319 /* logo.png in Resources */,
-				0B29BCC72DB48B61007DDF67 /* userSecrets.txt in Resources */,
+				0B80810A300E7E5F008FBCE1 /* userSecrets.txt in Resources */,
 				41323E1A2DA5DEF500E0F3F4 /* LaunchScreen.storyboard in Resources */,
+				0B808110300F0C91008FBCE1 /* keySecrets.json in Resources */,
 				41323E172DA5DEF500E0F3F4 /* Assets.xcassets in Resources */,
 				41323E152DA5DEF200E0F3F4 /* Main.storyboard in Resources */,
 			);
@@ -898,6 +1074,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		0BA42D9A2DDB2A96007E3D16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		41323E062DA5DEF100E0F3F4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -909,8 +1092,11 @@
 				0B85617F2DC5968200EECD08 /* DSLabelViewModel.swift in Sources */,
 				0B42DAC52DAE804D00540BCE /* CommonBuilder.swift in Sources */,
 				0B42DAC62DAE804D00540BCE /* MenuViewController.swift in Sources */,
+				0BD7F6992DDCCC44001B43DD /* UniversalViewInfo.swift in Sources */,
+				0BD7F6A02DDCCC44001B43DD /* UniversalViewModel.swift in Sources */,
 				0B29BCC92DB48BC8007DDF67 /* SecretService.swift in Sources */,
 				0B8561CE2DCD3CDE00EECD08 /* DSStackSize.swift in Sources */,
+				0BA42DB42DDB3547007E3D16 /* DSActivityIndicatorViewModelExtension.swift in Sources */,
 				0B29BCD12DB54DE2007DDF67 /* CardView.swift in Sources */,
 				0B8562292DCFCC4400EECD08 /* CommonCardSize.swift in Sources */,
 				0B42DAC72DAE804D00540BCE /* UserView.swift in Sources */,
@@ -922,6 +1108,7 @@
 				0B42DACA2DAE804D00540BCE /* UserRegistrationProvider.swift in Sources */,
 				0B42DACB2DAE804D00540BCE /* ModuleBuilder.swift in Sources */,
 				0B42DACC2DAE804D00540BCE /* UserRegistrationViewController.swift in Sources */,
+				0BD7F6AB2DDD4D49001B43DD /* UniversalProvider.swift in Sources */,
 				0B8561CA2DCD301B00EECD08 /* DSStackViewModel.swift in Sources */,
 				0B8561FB2DCE413200EECD08 /* UserInfoCardViewModel.swift in Sources */,
 				0B8561FC2DCE413200EECD08 /* UserInfoCard.swift in Sources */,
@@ -930,6 +1117,7 @@
 				0B42DACE2DAE804D00540BCE /* MenuInteractor.swift in Sources */,
 				0B42DAD12DAE804D00540BCE /* UserAutentificationDataFlow.swift in Sources */,
 				0B42DAD22DAE804D00540BCE /* UserAutentificationViewController.swift in Sources */,
+				0BA42DDC2DDBBC72007E3D16 /* ComponentFactory.swift in Sources */,
 				0B42DAD42DAE804D00540BCE /* UserBuilder.swift in Sources */,
 				0B42DAD52DAE804D00540BCE /* UniqueIdentifiable.swift in Sources */,
 				0B42DAD82DAE804D00540BCE /* UserAutentificationInteractor.swift in Sources */,
@@ -954,16 +1142,21 @@
 				0B29BCD52DB580C1007DDF67 /* CollectionCell.swift in Sources */,
 				0B8561C82DCD2FBA00EECD08 /* DSStack.swift in Sources */,
 				0B85616F2DC3AABF00EECD08 /* DSTextFieldState.swift in Sources */,
+				0BD7F69B2DDCCC44001B43DD /* UniversalViewController.swift in Sources */,
 				0B42DAE72DAE804D00540BCE /* TabBarRouterProtocol.swift in Sources */,
 				0B42DAE82DAE804D00540BCE /* UserRegistrationPresenter.swift in Sources */,
 				0B8561972DCAAF5100EECD08 /* DSImageSize.swift in Sources */,
-				0B8561D22DCD429F00EECD08 /* ComponentFactory.swift in Sources */,
+				0BD7F69F2DDCCC44001B43DD /* UniversalViewStyle.swift in Sources */,
 				0B42DAEA2DAE804D00540BCE /* MenuPresenter.swift in Sources */,
 				0B42DAEB2DAE804D00540BCE /* UserPresenter.swift in Sources */,
 				0B42DAEC2DAE804D00540BCE /* CommonDataFlow.swift in Sources */,
+				0BA42DCE2DDB766E007E3D16 /* UserInfoCardViewModelExtension.swift in Sources */,
 				0B8561732DC3ED3900EECD08 /* DSTextFieldSize.swift in Sources */,
 				0B42DAED2DAE804D00540BCE /* UserDataFlow.swift in Sources */,
 				0B05A6E12DB1308900C12749 /* ImageExtension.swift in Sources */,
+				0BA42DCA2DDB72B4007E3D16 /* DSContainerViewModelExtension.swift in Sources */,
+				0BA42DC52DDB58F3007E3D16 /* DSStackViewModelExtension.swift in Sources */,
+				0B80ED592DDAB48B004384DF /* DSLabelViewModelExtension.swift in Sources */,
 				0B8561942DCA936D00EECD08 /* UserAutentificationView.swift in Sources */,
 				0B8561A82DCC0A6700EECD08 /* UserAutentivicationViewStyle.swift in Sources */,
 				0B42DAF02DAE804D00540BCE /* UserRegistrationBuilder.swift in Sources */,
@@ -976,8 +1169,13 @@
 				0B29BCD82DB58570007DDF67 /* ReuseId.swift in Sources */,
 				0B8561572DC145E900EECD08 /* DSButton.swift in Sources */,
 				0B05A6DF2DB1300800C12749 /* ButtonExtension.swift in Sources */,
+				0BD7F69C2DDCCC44001B43DD /* UniversalInteractor.swift in Sources */,
+				0BA42DBC2DDB4EFD007E3D16 /* ErrorViewModelExtension.swift in Sources */,
 				0B8561922DC98BE500EECD08 /* DSActivityIndicatorSize.swift in Sources */,
+				0BD7F69A2DDCCC44001B43DD /* UniversalDataFlow.swift in Sources */,
+				0BA42DD52DDB8CFB007E3D16 /* ActionHandler.swift in Sources */,
 				0B42DAF22DAE804D00540BCE /* CommonViewController.swift in Sources */,
+				0B7722C62DDA15AC00F94144 /* JsonMapper.swift in Sources */,
 				0B42DAF32DAE804D00540BCE /* MenuDataFlow.swift in Sources */,
 				0B8561592DC145F700EECD08 /* DSButtonViewModel.swift in Sources */,
 				0B8561812DC5A79700EECD08 /* DSLabelStyle.swift in Sources */,
@@ -991,27 +1189,35 @@
 				0B42DAF82DAE804D00540BCE /* MenuProvider.swift in Sources */,
 				0B8561902DC98B6300EECD08 /* DSActivityIndicatorStyle.swift in Sources */,
 				0B42DAFA2DAE804D00540BCE /* ItemViewModel.swift in Sources */,
+				0BD7F6AF2DDD518A001B43DD /* BDUICasheStore.swift in Sources */,
 				0B42DAFB2DAE804D00540BCE /* MenuBuilder.swift in Sources */,
 				0B05A6E92DB15EF400C12749 /* ViewFactory.swift in Sources */,
 				0B8561E02DCD848700EECD08 /* DSContainerViewModel.swift in Sources */,
 				0B8561852DC5AA8300EECD08 /* DSLabelSize.swift in Sources */,
 				0B85618A2DC98A3B00EECD08 /* DSActivityIndicator.swift in Sources */,
+				0BA42DD72DDBB451007E3D16 /* CommonCardViewModelExtension.swift in Sources */,
 				0B42DAFD2DAE804D00540BCE /* MenuView.swift in Sources */,
+				0BD7F6A22DDCCC44001B43DD /* UniversalBuilder.swift in Sources */,
 				0B42DAFE2DAE804D00540BCE /* UserAutentificationProvider.swift in Sources */,
 				0B29BCD32DB57EC6007DDF67 /* RefreshControlDelegate.swift in Sources */,
 				0B8561832DC5A93900EECD08 /* DSLabelState.swift in Sources */,
+				0BA42DC12DDB54F2007E3D16 /* DSSpacerViewModelExtension.swift in Sources */,
 				0B42DAFF2DAE804D00540BCE /* UserProvider.swift in Sources */,
 				0B42DB012DAE804D00540BCE /* CommonProvider.swift in Sources */,
 				0B42DB022DAE804D00540BCE /* UserInteractor.swift in Sources */,
-				0B8561E72DCD869500EECD08 /* ApplyLayoutHelper.swift in Sources */,
 				0B42DB042DAE804D00540BCE /* CommonView.swift in Sources */,
+				0BA42DB82DDB387D007E3D16 /* DSImageViewModelExtension.swift in Sources */,
+				0BD7F6AD2DDD4E80001B43DD /* BDUIService.swift in Sources */,
 				0B85618E2DC98A7300EECD08 /* DSActivityIndicatorState.swift in Sources */,
+				0BD7F6A62DDD333C001B43DD /* UniversalViewModelExtension.swift in Sources */,
 				0B85618C2DC98A5F00EECD08 /* DSActivityIndicatorViewModel.swift in Sources */,
 				0B42DB122DAEEC0300540BCE /* UserDataStore.swift in Sources */,
 				0B42DB062DAE804D00540BCE /* UserAutentificationBuilder.swift in Sources */,
 				0B05A6ED2DB1602700C12749 /* AppereanceViews.swift in Sources */,
 				0B8561622DC14E5400EECD08 /* DSButtonState.swift in Sources */,
+				0BD7F69E2DDCCC44001B43DD /* UniversalView.swift in Sources */,
 				0B85617D2DC5965500EECD08 /* DSLabel.swift in Sources */,
+				0B80ED5E2DDAB9B5004384DF /* DSTextFieldViewModelExtension.swift in Sources */,
 				0B8561B02DCC318100EECD08 /* UserRegistrationViewStyle.swift in Sources */,
 				0B42DB072DAE804D00540BCE /* UserInfoViewModel.swift in Sources */,
 				41323E102DA5DEF100E0F3F4 /* SceneDelegate.swift in Sources */,
@@ -1029,6 +1235,8 @@
 				0B8561EC2DCD8DDA00EECD08 /* DSSpacerViewModel.swift in Sources */,
 				3EFBEF2433547655B1F3DAD9 /* MenuDetailsViewModel.swift in Sources */,
 				0B8562272DCFC94500EECD08 /* CommonCardStyle.swift in Sources */,
+				0B7722C22DDA128100F94144 /* LayoutUtils.swift in Sources */,
+				0BD7F69D2DDCCC44001B43DD /* UniversalPresenter.swift in Sources */,
 				BF7D5FA0BA27AAC66F35534F /* MenuDetailsProvider.swift in Sources */,
 				0B8561602DC14E0700EECD08 /* DSButtonSize.swift in Sources */,
 				0B05A6D92DB1198500C12749 /* StringExtension.swift in Sources */,
@@ -1036,15 +1244,25 @@
 				0B8561712DC3C2EE00EECD08 /* DSTextField.swift in Sources */,
 				047ED411F2B5989F915C9393 /* MenuDetailsView.swift in Sources */,
 				0B42DB182DAEF11800540BCE /* UserSessionService.swift in Sources */,
+				0B7722CA2DDA34D400F94144 /* DSLayoutExtension.swift in Sources */,
 				0B8561BA2DCD0C7800EECD08 /* UserViewModel.swift in Sources */,
 				0B8561EA2DCD8DAC00EECD08 /* DSSpacer.swift in Sources */,
 				0B8562052DCE850400EECD08 /* DSStackAligment.swift in Sources */,
 				0B8561B22DCC336300EECD08 /* UserRegistrationViewInfo.swift in Sources */,
+				0B7722C82DDA160600F94144 /* DSButtonViewModelExtension.swift in Sources */,
 				0B85622F2DD01CC300EECD08 /* CommonViewStyle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0BA42DA32DDB2A96007E3D16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 41323E092DA5DEF100E0F3F4 /* Bakery */;
+			targetProxy = 0BA42DA22DDB2A96007E3D16 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		41323E132DA5DEF200E0F3F4 /* Main.storyboard */ = {
@@ -1066,6 +1284,44 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		0BA42DA42DDB2A96007E3D16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3R76XGA3RM;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Elizaveta-Kravchenkova.BakeryTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bakery.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bakery";
+			};
+			name = Debug;
+		};
+		0BA42DA52DDB2A96007E3D16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3R76XGA3RM;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Elizaveta-Kravchenkova.BakeryTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bakery.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bakery";
+			};
+			name = Release;
+		};
 		41323E1C2DA5DEF500E0F3F4 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1244,6 +1500,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		0BA42DA62DDB2A96007E3D16 /* Build configuration list for PBXNativeTarget "BakeryTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BA42DA42DDB2A96007E3D16 /* Debug */,
+				0BA42DA52DDB2A96007E3D16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		41323E052DA5DEF100E0F3F4 /* Build configuration list for PBXProject "Bakery" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

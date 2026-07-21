@@ -27,6 +27,12 @@ class ActionService: ActionServiceProtocol {
             self.username = name
             self.password = pass
         }
+        
+        let (k,_) = SecretService.getKey(for: "actions")
+        if let key = k {
+            self.actionKey = key
+        }
+
         let config = URLSessionConfiguration.default
         config.timeoutIntervalForRequest = AppConfig.timeoutIntervalForRequest
         config.timeoutIntervalForResource = AppConfig.timeoutIntervalForResource
@@ -36,7 +42,8 @@ class ActionService: ActionServiceProtocol {
     let session : URLSession
     let imageLoader: ImageLoaderProtocol = ImageLoader.shared
     let imageDataStore: ImageDataStoreProtocol = ImageDataStore.shared
-    private let baseURL = AppConfig.actionsBaseUrl
+    private let baseURL = AppConfig.baseUrl
+    private var actionKey = ""
     private var username = ""
     private var password = ""
     
@@ -82,13 +89,14 @@ class ActionService: ActionServiceProtocol {
         }
         let base64LoginString = loginData.base64EncodedString()
     
-        guard let url = URL(string: baseURL) else {
+        guard let url = URL(string: "\(baseURL)\(actionKey)") else {
             return (nil, .getActionFailed(underlyingError: URLError(.badURL)))
         }
     
         var request = URLRequest(url: url)
         request.httpMethod = "GET"
-        request.setValue("Basic \(base64LoginString)", forHTTPHeaderField: "Authorization")
+        request.setValue(username, forHTTPHeaderField: "X-Master-Key")
+        request.setValue("false", forHTTPHeaderField: "X-Bin-Meta")
             
         do {
             let (data, _) = try await session.data(for: request)

@@ -44,6 +44,12 @@ class UserService: UserServiceProtocol {
             self.password = pass
         }
         
+        let (k,_) = SecretService.getKey(for: "user")
+        if let key = k {
+            self.userKey = key
+        }
+
+        
         let config = URLSessionConfiguration.default
         config.timeoutIntervalForRequest = AppConfig.timeoutIntervalForRequest
         config.timeoutIntervalForResource = AppConfig.timeoutIntervalForResource
@@ -51,7 +57,8 @@ class UserService: UserServiceProtocol {
     }
     
     let session : URLSession
-    private let baseURL = AppConfig.userBaseUrl
+    private let baseURL = AppConfig.baseUrl
+    private var userKey  = ""
     private var username = ""
     private var password = ""
     
@@ -133,21 +140,26 @@ class UserService: UserServiceProtocol {
         }
         let base64LoginString = loginData.base64EncodedString()
     
-        guard let url = URL(string: baseURL) else {
+        guard let url = URL(string: "\(baseURL)\(userKey)") else {
             return (nil, .getUserFailed(underlyingError: URLError(.badURL)))
         }
     
         var request = URLRequest(url: url)
         request.httpMethod = "GET"
-        request.setValue("Basic \(base64LoginString)", forHTTPHeaderField: "Authorization")
+        request.setValue(username, forHTTPHeaderField: "X-Master-Key")
+        request.setValue("false", forHTTPHeaderField: "X-Bin-Meta")
+//        request.setValue("Basic \(base64LoginString)", forHTTPHeaderField: "Authorization")
             
         do {
-            let (data, _) = try await session.data(for: request)
+            let (data, response) = try await session.data(for: request)
+            
             let decoder = JSONDecoder()
             let ans = try decoder.decode(UserResponse.self, from: data).users
+            
             return (ans, nil)
         }
         catch {
+            print("Request failed: \(error)")
             return (nil, .getUserFailed(underlyingError: error))
         }
     }
@@ -161,13 +173,13 @@ class UserService: UserServiceProtocol {
         }
         let base64LoginString = loginData.base64EncodedString()
     
-        guard let url = URL(string: baseURL) else {
+        guard let url = URL(string: "\(baseURL)\(userKey)") else {
             return .getUserFailed(underlyingError: URLError(.badURL))
         }
     
         var request = URLRequest(url: url)
-        request.httpMethod = "POST"
-        request.setValue("Basic \(base64LoginString)", forHTTPHeaderField: "Authorization")
+        request.httpMethod = "PUT"
+        request.setValue(username, forHTTPHeaderField: "X-Master-Key")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         
         let payload = UserRequest(users: users)

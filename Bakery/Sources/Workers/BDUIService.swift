@@ -60,7 +60,8 @@ extension BDUIServiceError: LocalizedError {
     
         var request = URLRequest(url: url)
         request.httpMethod = "GET"
-        request.setValue("Basic \(base64LoginString)", forHTTPHeaderField: "Authorization")
+        request.setValue(username, forHTTPHeaderField: "X-Master-Key")
+        request.setValue("false", forHTTPHeaderField: "X-Bin-Meta")
             
         do {
             let (data, _) = try await session.data(for: request)

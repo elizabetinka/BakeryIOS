@@ -96,9 +96,17 @@ extension UniversalViewController: UniversalDelegate{
 
     func refreshData() {
         print("UniversalViewController.reloadData")
-        Task {
-            await initRequest()
-        }
+        UIView.animate(withDuration: 0.15) {
+                self.view.alpha = 0
+            } completion: { _ in
+                Task {
+                    await self.initRequest()
+
+                    UIView.animate(withDuration: 0.15) {
+                        self.view.alpha = 1
+                    }
+                }
+            }
     }
 }
 
