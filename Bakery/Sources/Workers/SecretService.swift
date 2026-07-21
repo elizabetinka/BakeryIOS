@@ -24,11 +24,11 @@ class SecretService {
             do {
                 let content = try String(contentsOfFile: path, encoding: .utf8)
                 let words = content.split(separator: " ")
-                guard words.count >= 2 else {
+                guard words.count == 1 else {
                     return (nil,nil,SecretServiceError.authFailed(message: "не удалось распознать формат файла секретов"))
                 }
-
-                return (String(words[0]), String(words[1]), nil)
+                let cleaned = String(words[0]).trimmingCharacters(in: CharacterSet.whitespacesAndNewlines)
+                return (cleaned, "", nil)
                 
             } catch {
                 return (nil,nil,SecretServiceError.authFailed(message: "не удалось прочитать файл с секретами"))

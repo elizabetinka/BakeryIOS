@@ -1,0 +1,14 @@
+{
+    "actions": [
+        {
+            "uid": 1,
+            "name": "Дубайский шоколад",
+            "image": "https://s6.iimage.su/s/20/ujFdfGTxKoR4jgzALSmb6QknVnHbAfj6AWZmQ28Fr.jpg"
+        },
+        {
+            "uid": 2,
+            "name": "Пасхальный кулич",
+            "image": "https://s6.iimage.su/s/20/uAXgeegxOFoYXmmYMohCtVt25Woqz27L3RhzRlnC2.jpg"
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "style": "primary",
+    "topComponent": 0,
+    "bottomComponent": 3,
+    "components": [
+        {
+            "componentType": "image",
+            "identifier": "logo",
+            "size": "default",
+            "imageBase64": "",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "topMargin": "l"
+                }
+            }
+        },
+        {
+            "componentType": "label",
+                "identifier": "title_label",
+                "text": "Ваш промокод",
+                "style": "primary",
+                "size": "m",
+                "state": "default",
+                "layout": {
+                    "margin": {
+                        "width": "fill",
+                        "topMargin": "xl",
+                        "HMargin": "m"
+                    }
+                }
+        },
+        {
+            "componentType": "label",
+                "identifier": "value_label",
+                "text": "9080",
+                "style": "primary",
+                "size": "l",
+                "state": "default",
+                "layout": {
+                    "margin": {
+                        "width": "fill",
+                        "topMargin": "m",
+                        "HMargin": "m"
+                    }
+                }
+        },
+        {
+            "componentType": "button",
+            "identifier": "route-button",
+            "title": "Вернуться",
+            "style": "primary",
+            "size": "medium",
+            "state": "default",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "topMargin": "m"
+                },
+                "padding": {
+                    "hPadding": "m",
+                    "vPadding": "xs"
+                }
+            },
+            "action": {
+                "type": "route",
+                "target": "home"
+            }
+        },
+        {
+            "componentType": "activityIndicator",
+            "identifier": "my_activityIndicator",
+            "style": "primary",
+            "size": "large",
+            "state": "stopped",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "vAlign": "center"
+                }
+            }
+        }
+    ]
+}

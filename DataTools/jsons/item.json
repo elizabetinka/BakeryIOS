@@ -1,0 +1,84 @@
+{
+    "items": [
+        {
+            "uid": 1,
+            "name": "3 шоколада",
+            "cost": 250,
+            "kcal": 200,
+            "description": "3 вида мусса: шоколадный, белый и молочный. Внутри - нежный мусс, а снаружи - хрустящая шоколадная оболочка.",
+            "itemImage": "https://s6.iimage.su/s/20/ujMn0PDx25zRs4NZE0icycQG7pbtSaynz67SMg0mb.jpg"
+        },
+        {
+            "uid": 2,
+            "name": "Черный лес",
+            "cost": 220,
+            "kcal": 300,
+            "description": "Нежный шоколадный бисквит с начинкой из вишни.",
+            "itemImage": "https://s6.iimage.su/s/20/uJ7fVi9xymBZFtKg10VFI7gme2UBANcRjGr0ZN8nc.jpg"
+        },
+        {
+            "uid": 3,
+            "name": "Брауни",
+            "cost": 270,
+            "kcal": 310,
+            "description": "Шоколадный бисквит с орехами и шоколадной начинкой. Подается с мороженым.",
+            "itemImage": "https://s6.iimage.su/s/20/uRdLVTYxacIZpn3QeIvn2ff2N3hXCWC5r5izzLJuh.jpg"
+        },
+        {
+            "uid": 4,
+            "name": "Киевский торт",
+            "cost": 240,
+            "kcal": 385,
+            "description": "Хороший выбор для любителей похрустеть. Состоит из двух слоев бисквита с орехами и крема. Десерт содержит в себе много разнообразных текстур.",
+            "itemImage": "https://s6.iimage.su/s/20/uK7Gaiex5Yl75y6qWaiqpDIAB3jo1K6EwUdvysA4y.jpg"
+        },
+        {
+            "uid": 5,
+            "name": "Медовик",
+            "cost": 200,
+            "kcal": 487,
+            "description": "Вечная класика. Торт из медовых коржей с нежным кремом. Подается с ягодами.",
+            "itemImage": "https://s6.iimage.su/s/20/uuunpC4xeAJ2nzXgfSBj1rCmGz2KqkJRj6M2OnNph.jpg"
+        },
+        {
+            "uid": 6,
+            "name": "Молочная девочка с фисташкой",
+            "cost": 270,
+            "kcal": 335,
+            "description": "Торт из двух видов бисквита: фисташкового и ванильного. Между ними крем пломбир.",
+            "itemImage": "https://s6.iimage.su/s/20/uE38Yeix6NZjtzXwGR3WtpzzU6AHdzJUR52X3n67Z.jpg"
+        },
+        {
+            "uid": 7,
+            "name": "Наполеон",
+            "cost": 199,
+            "kcal": 320,
+            "description": "Легендарный торт из слоеного теста с кремом. Подается с ягодами.",
+            "itemImage": "https://s6.iimage.su/s/20/uV7zWd9xZ9KszSS6snHGUWK1tr7yGU5CfRlXN5E1A.jpg"
+        },
+        {
+            "uid": 8,
+            "name": "Прага",
+            "cost": 310,
+            "kcal": 210,
+            "description": "ООчень шоколадный торт. В процессе приготовления используется много шоколада.  Состоит из шоколадного бисквита и шоколадного крема. Изюменкой этого торта является конфи из абрикосов.",
+            "itemImage": "https://s6.iimage.su/s/20/ube4sP5xuUGceNYvcchIjvJF7U2NF7z5TRpEbJhSV.jpg"
+        },
+        {
+            "uid": 9,
+            "name": "Красный бархат",
+            "cost": 170,
+            "kcal": 215,
+            "description": "Американский торт с ярким красным цветом. Состоит из бисквита с какао и крема на основе сыра Филадельфия.",
+            "itemImage": "https://s6.iimage.su/s/20/u7nA69KxmqfrXrsllGzN7wSa4EWNXY9inzfyEUabd.jpg"
+        },
+        {
+            "uid": 10,
+            "name": "Тирамису",
+            "cost": 225,
+            "kcal": 240,
+            "description": "Нежный кофейный десерт, состоящий из печенья савоярди, крема на основе маскарпоне и итальянского кофе.",
+            "itemImage": "https://s6.iimage.su/s/20/uCOFsc6xiQNj2ZkGZw7aiLgpHNE0KaNjjtczWXEy5.jpg"
+        }
+    ]
+}

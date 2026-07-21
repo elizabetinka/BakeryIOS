@@ -1,0 +1,111 @@
+{
+    "style": "primary",
+    "topComponent": 0,
+    "bottomComponent": 3,
+    "components": [
+        {
+            "componentType": "image",
+            "identifier": "logo",
+            "size": "default",
+            "imageBase64": "",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "topMargin": "l"
+                }
+            }
+        },
+        {
+            "componentType": "button",
+            "identifier": "refresh-button",
+            "title": "Обновить",
+            "style": "primary",
+            "size": "medium",
+            "state": "default",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "topMargin": "xl"
+                },
+                "padding": {
+                    "hPadding": "m",
+                    "vPadding": "xs"
+                }
+            },
+            "action": {
+                "type": "custom",
+                "handler_name": "some-screen/refresh"
+            }
+        },
+        {
+            "componentType": "button",
+            "identifier": "route-button",
+            "title": "Вернуться",
+            "style": "primary",
+            "size": "medium",
+            "state": "default",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "topMargin": "m"
+                },
+                "padding": {
+                    "hPadding": "m",
+                    "vPadding": "xs"
+                }
+            },
+            "action": {
+                "type": "route",
+                "target": "home"
+            }
+        },
+        {
+            "componentType": "button",
+            "identifier": "feature-button",
+            "title": "Перейти к фиче",
+            "style": "primary",
+            "size": "medium",
+            "state": "default",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "topMargin": "m"
+                },
+                "padding": {
+                    "hPadding": "m",
+                    "vPadding": "xs"
+                }
+            },
+            "action": {
+                "type": "route",
+                "target": "promocode-screen"
+            }
+        },
+        {
+            "componentType": "spacer",
+            "identifier": "my_spacer",
+            "minHeight": 20,
+            "layout": {
+                "margin": {
+                    "width": "fill",
+                    "topMargin": "zero",
+                    "bottomMargin": "zero",
+                    "HMargin": "m"
+                }
+            }
+        },
+        {
+            "componentType": "activityIndicator",
+            "identifier": "my_activityIndicator",
+            "style": "primary",
+            "size": "large",
+            "state": "stopped",
+            "layout": {
+                "margin": {
+                    "hAlign": "center",
+                    "vAlign": "center"
+                }
+            }
+        }
+    ]
+}
